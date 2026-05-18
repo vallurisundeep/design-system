@@ -1,0 +1,12 @@
+{
+  "color": {
+    "primary": {
+      "value": "#3B82F6",
+      "type": "color"
+    },
+    "secondary": {
+      "value": "#10B981",
+      "type": "color"
+    }
+  }
+}

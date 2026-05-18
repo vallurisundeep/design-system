@@ -1,0 +1,12 @@
+{
+  "name": "@zenx/tokens",
+  "version": "0.0.1",
+  "description": "Design tokens",
+  "scripts": {
+    "build": "style-dictionary build --config style-dictionary.config.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.0.0",
+    "@tokens-studio/sd-transforms": "^1.0.0"
+  }
+}
